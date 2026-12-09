@@ -560,6 +560,37 @@ a:hover {
   font-size: 1.5rem;
 }
 
+.oc-role {
+  display: grid;
+  grid-template-columns: 1fr 2.3fr;
+  gap: 0.75rem 2rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.oc-role h3 {
+  margin: 0;
+  color: var(--red-dark);
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.oc-role ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.oc-role li + li {
+  margin-top: 0.85rem;
+}
+
+@media (max-width: 60rem) {
+  .oc-role {
+    grid-template-columns: 1fr;
+  }
+}
+
 .committee-status {
   color: var(--red);
   font-size: 0.65em;
@@ -578,11 +609,16 @@ a:hover {
 .ipc-members li {
   padding-block: 0.85rem;
   border-top: 1px solid var(--line);
+}
+
+.oc-role li,
+.ipc-members li {
   color: var(--grey);
   font-size: 0.9375rem;
   line-height: 1.45;
 }
 
+.oc-role strong,
 .ipc-members strong {
   display: block;
   margin-bottom: 0.15rem;
