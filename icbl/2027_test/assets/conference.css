@@ -408,7 +408,7 @@ a:hover {
 }
 
 .section-heading p,
-.conference-card > p:not(.card-label),
+.conference-card > p:not(.card-label, .card-theme),
 .participation-links p,
 .content-stack p {
   color: var(--grey);
@@ -453,6 +453,17 @@ a:hover {
 
 .conference-card :is(h2, h3) + p {
   margin-top: 0.8rem;
+}
+
+.card-theme {
+  margin-bottom: 0.65rem;
+  color: var(--red-dark);
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.conference-card > p:last-of-type {
   margin-bottom: 1.3rem;
 }
 
