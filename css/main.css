@@ -13,16 +13,19 @@ Primary use:
 
 @font-face {
   font-family: Barlow-Regular;
+  font-display: swap;
   src: url('../fonts/Barlow/Barlow-Regular.ttf'); 
 }
 
 @font-face {
   font-family: Barlow-Medium;
+  font-display: swap;
   src: url('../fonts/Barlow/Barlow-Medium.ttf'); 
 }
 
 @font-face {
   font-family: Barlow-Bold;
+  font-display: swap;
   src: url('../fonts/Barlow/Barlow-Bold.ttf'); 
 }
 
